@@ -1,0 +1,965 @@
+2026-11-25 12:45:24,171 - 126383 - hummingbot.core.trading_core - INFO - Markets recorder initialized with database: conf_buy_sell_gemini_2
+2026-11-25 12:45:24,201 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Started
+2026-11-25 12:45:24,201 - 126383 - hummingbot.core.trading_core - INFO - Creating the clock with tick size: 1.0
+2026-11-25 12:45:24,201 - 126383 - hummingbot.core.trading_core - INFO - Clock started successfully
+2026-11-25 12:45:24,203 - 126383 - hummingbot.core.trading_core - INFO - 'buy_sell_gemini' strategy execution started.
+2026-11-25 12:45:24,203 - 126383 - hummingbot.core.trading_core - INFO - Strategy buy_sell_gemini started successfully
+2026-11-25 12:45:24,838 - 126383 - hummingbot.connector.exchange.binance.binance_exchange.BinanceExchange - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 12:45:25,000 - 126383 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-25 12:45:25,822 - 126383 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - INFO - Subscribed to public order book and trade channels...
+2026-11-25 12:45:25,991 - 126383 - hummingbot.core.data_type.order_book_tracker - INFO - Initialized order book for BTC-USDT. 1/1 completed.
+2026-11-25 12:45:26,023 - 126383 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-25 12:45:26,167 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 12:45:27,229 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 12:45:28,000 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #01
+2026-11-25 12:45:28,002 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 buy placed
+2026-11-25 12:45:28,333 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611bb753df2803f9 for 0.00043000 BTC-USDT at 58027.87000000.
+2026-11-25 12:45:28,486 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621528.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00043000", "price": "58027.87000000", "order_id": "x-MG43PCSNBBCUT6611bb753df2803f9", "creation_timestamp": 1795621528.0, "exchange_order_id": "17752064", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:48:39,243 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611bb753df2803f9 amounting to 0.00043000/0.00043000 BTC has been filled at 58027.87000000 USDT.
+2026-11-25 12:48:39,244 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00043000 BTC-USDT at 58027.87
+2026-11-25 12:48:39,413 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621719.0, "order_id": "x-MG43PCSNBBCUT6611bb753df2803f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58027.87000000", "amount": "0.00043000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3581900", "exchange_order_id": "17752064", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:48:39,495 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00043000 quote 24.9519841000000000
+2026-11-25 12:48:39,639 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621719.0, "order_id": "x-MG43PCSNBBCUT6611bb753df2803f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00043000", "quote_asset_amount": "24.9519841000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17752064", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:48:39,639 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611bb753df2803f9 completely filled.
+2026-11-25 12:48:40,000 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #01
+2026-11-25 12:48:40,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58173.177119
+2026-11-25 12:48:40,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 sell placed
+2026-11-25 12:48:40,338 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611bc2c58a9103f9 for 0.00043000 BTC-USDT at 58173.17000000.
+2026-11-25 12:48:40,489 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621720.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00043000", "price": "58173.17000000", "order_id": "x-MG43PCSNSBCUT6611bc2c58a9103f9", "creation_timestamp": 1795621720.0, "exchange_order_id": "17752881", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:49:12,021 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611bc2c58a9103f9 amounting to 0.00043000/0.00043000 BTC has been filled at 58173.17000000 USDT.
+2026-11-25 12:49:12,022 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00043000 BTC-USDT at 58173.17
+2026-11-25 12:49:12,156 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621752.0, "order_id": "x-MG43PCSNSBCUT6611bc2c58a9103f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "58173.17000000", "amount": "0.00043000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3581957", "exchange_order_id": "17752881", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:49:12,203 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00043000 quote 25.0144631000000000
+2026-11-25 12:49:12,203 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #1 completed
+2026-11-25 12:49:12,356 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621752.0, "order_id": "x-MG43PCSNSBCUT6611bc2c58a9103f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00043000", "quote_asset_amount": "25.0144631000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17752881", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:49:12,357 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611bc2c58a9103f9 completely filled.
+2026-11-25 12:49:13,003 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #02
+2026-11-25 12:49:13,004 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #2 buy placed
+2026-11-25 12:49:13,278 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611bc4bd200e03f9 for 0.00042000 BTC-USDT at 58211.91000000.
+2026-11-25 12:49:13,409 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621753.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58211.91000000", "order_id": "x-MG43PCSNBBCUT6611bc4bd200e03f9", "creation_timestamp": 1795621753.0, "exchange_order_id": "17753049", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:51:22,213 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611bc4bd200e03f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58211.91000000 USDT.
+2026-11-25 12:51:22,213 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 58211.91
+2026-11-25 12:51:22,384 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621882.0, "order_id": "x-MG43PCSNBBCUT6611bc4bd200e03f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58211.91000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3582097", "exchange_order_id": "17753049", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:51:22,439 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.4490022000000000
+2026-11-25 12:51:22,619 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621882.0, "order_id": "x-MG43PCSNBBCUT6611bc4bd200e03f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.4490022000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17753049", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:51:22,619 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611bc4bd200e03f9 completely filled.
+2026-11-25 12:51:23,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #02
+2026-11-25 12:51:23,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58357.677956
+2026-11-25 12:51:23,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #2 sell placed
+2026-11-25 12:51:23,269 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611bcc7cbb5803f9 for 0.00042000 BTC-USDT at 58357.67000000.
+2026-11-25 12:51:23,412 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621883.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58357.67000000", "order_id": "x-MG43PCSNSBCUT6611bcc7cbb5803f9", "creation_timestamp": 1795621883.0, "exchange_order_id": "17753604", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:52:59,109 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611bcc7cbb5803f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58357.67000000 USDT.
+2026-11-25 12:52:59,109 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 58357.67
+2026-11-25 12:52:59,275 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621979.0, "order_id": "x-MG43PCSNSBCUT6611bcc7cbb5803f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "58357.67000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3582220", "exchange_order_id": "17753604", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:52:59,354 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.5102214000000000
+2026-11-25 12:52:59,354 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #2 completed
+2026-11-25 12:52:59,518 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621979.0, "order_id": "x-MG43PCSNSBCUT6611bcc7cbb5803f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.5102214000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17753604", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:52:59,518 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611bcc7cbb5803f9 completely filled.
+2026-11-25 12:53:00,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #03
+2026-11-25 12:53:00,002 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #3 buy placed
+2026-11-25 12:53:00,272 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611bd244d7fd03f9 for 0.00042000 BTC-USDT at 58364.00000000.
+2026-11-25 12:53:00,410 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621980.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58364.00000000", "order_id": "x-MG43PCSNBBCUT6611bd244d7fd03f9", "creation_timestamp": 1795621980.0, "exchange_order_id": "17754043", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:53:15,397 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611bd244d7fd03f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58364.00000000 USDT.
+2026-11-25 12:53:15,397 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 58364.00
+2026-11-25 12:53:15,553 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621995.0, "order_id": "x-MG43PCSNBBCUT6611bd244d7fd03f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58364.00000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3582233", "exchange_order_id": "17754043", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:53:15,631 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.5128800000000000
+2026-11-25 12:53:15,804 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621995.0, "order_id": "x-MG43PCSNBBCUT6611bd244d7fd03f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.5128800000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17754043", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:53:15,804 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611bd244d7fd03f9 completely filled.
+2026-11-25 12:53:16,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #03
+2026-11-25 12:53:16,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58510.148790
+2026-11-25 12:53:16,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #3 sell placed
+2026-11-25 12:53:16,267 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611bd338f8a303f9 for 0.00042000 BTC-USDT at 58510.14000000.
+2026-11-25 12:53:16,404 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795621996.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58510.14000000", "order_id": "x-MG43PCSNSBCUT6611bd338f8a303f9", "creation_timestamp": 1795621996.0, "exchange_order_id": "17754110", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:55:24,811 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611bd338f8a303f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58510.14000000 USDT.
+2026-11-25 12:55:24,811 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 58510.14
+2026-11-25 12:55:24,956 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795622124.0, "order_id": "x-MG43PCSNSBCUT6611bd338f8a303f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "58510.14000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3582352", "exchange_order_id": "17754110", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:55:25,037 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.5742588000000000
+2026-11-25 12:55:25,037 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #3 completed
+2026-11-25 12:55:25,174 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795622124.0, "order_id": "x-MG43PCSNSBCUT6611bd338f8a303f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.5742588000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17754110", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:55:25,174 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611bd338f8a303f9 completely filled.
+2026-11-25 12:55:25,241 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #04
+2026-11-25 12:55:25,241 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #4 buy placed
+2026-11-25 12:55:25,512 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611bdaed061403f9 for 0.00042000 BTC-USDT at 58454.00000000.
+2026-11-25 12:55:25,649 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795622125.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58454.00000000", "order_id": "x-MG43PCSNBBCUT6611bdaed061403f9", "creation_timestamp": 1795622125.0, "exchange_order_id": "17754648", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 12:56:46,422 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611bdaed061403f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58454.00000000 USDT.
+2026-11-25 12:56:46,422 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 58454.00
+2026-11-25 12:56:46,571 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795622206.0, "order_id": "x-MG43PCSNBBCUT6611bdaed061403f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58454.00000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3582471", "exchange_order_id": "17754648", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 12:56:46,637 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.5506800000000000
+2026-11-25 12:56:46,771 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795622206.0, "order_id": "x-MG43PCSNBBCUT6611bdaed061403f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.5506800000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17754648", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 12:56:46,771 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611bdaed061403f9 completely filled.
+2026-11-25 12:56:47,000 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #04
+2026-11-25 12:56:47,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58600.374150
+2026-11-25 12:56:47,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #4 sell placed
+2026-11-25 12:56:47,270 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611bdfcc92b603f9 for 0.00042000 BTC-USDT at 58600.37000000.
+2026-11-25 12:56:47,422 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795622207.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58600.37000000", "order_id": "x-MG43PCSNSBCUT6611bdfcc92b603f9", "creation_timestamp": 1795622207.0, "exchange_order_id": "17755006", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 13:11:21,363 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611bdfcc92b603f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58600.37000000 USDT.
+2026-11-25 13:11:21,364 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 58600.37
+2026-11-25 13:11:21,503 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623081.0, "order_id": "x-MG43PCSNSBCUT6611bdfcc92b603f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "58600.37000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3583177", "exchange_order_id": "17755006", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 13:11:21,582 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.6121554000000000
+2026-11-25 13:11:21,582 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #4 completed
+2026-11-25 13:11:21,737 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623081.0, "order_id": "x-MG43PCSNSBCUT6611bdfcc92b603f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.6121554000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17755006", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 13:11:21,737 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611bdfcc92b603f9 completely filled.
+2026-11-25 13:11:22,000 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #05
+2026-11-25 13:11:22,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #5 buy placed
+2026-11-25 13:11:22,272 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611c13f4029203f9 for 0.00042000 BTC-USDT at 58584.49000000.
+2026-11-25 13:11:22,446 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623082.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58584.49000000", "order_id": "x-MG43PCSNBBCUT6611c13f4029203f9", "creation_timestamp": 1795623082.0, "exchange_order_id": "17758461", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 13:11:37,637 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611c13f4029203f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58584.49000000 USDT.
+2026-11-25 13:11:37,637 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 58584.49
+2026-11-25 13:11:37,786 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623097.0, "order_id": "x-MG43PCSNBBCUT6611c13f4029203f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58584.49000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3583265", "exchange_order_id": "17758461", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 13:11:37,837 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.6054858000000000
+2026-11-25 13:11:37,979 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623097.0, "order_id": "x-MG43PCSNBBCUT6611c13f4029203f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.6054858000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17758461", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 13:11:37,979 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611c13f4029203f9 completely filled.
+2026-11-25 13:11:38,050 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #05
+2026-11-25 13:11:38,051 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58731.190898
+2026-11-25 13:11:38,051 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #5 sell placed
+2026-11-25 13:11:38,322 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611c14e8eaeb03f9 for 0.00042000 BTC-USDT at 58731.19000000.
+2026-11-25 13:11:38,463 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623098.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58731.19000000", "order_id": "x-MG43PCSNSBCUT6611c14e8eaeb03f9", "creation_timestamp": 1795623098.0, "exchange_order_id": "17758577", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 13:20:32,875 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611c14e8eaeb03f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58731.19000000 USDT.
+2026-11-25 13:20:32,875 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 58731.19
+2026-11-25 13:20:33,046 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623632.0, "order_id": "x-MG43PCSNSBCUT6611c14e8eaeb03f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "58731.19000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3583746", "exchange_order_id": "17758577", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 13:20:33,089 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.6670998000000000
+2026-11-25 13:20:33,090 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #5 completed
+2026-11-25 13:20:33,239 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623632.0, "order_id": "x-MG43PCSNSBCUT6611c14e8eaeb03f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.6670998000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17758577", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 13:20:33,239 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611c14e8eaeb03f9 completely filled.
+2026-11-25 13:20:33,310 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #06
+2026-11-25 13:20:33,310 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #6 buy placed
+2026-11-25 13:20:33,584 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611c34d053a203f9 for 0.00042000 BTC-USDT at 58560.00000000.
+2026-11-25 13:20:33,740 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795623633.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58560.00000000", "order_id": "x-MG43PCSNBBCUT6611c34d053a203f9", "creation_timestamp": 1795623633.0, "exchange_order_id": "17760716", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 13:35:41,037 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611c34d053a203f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58560.00000000 USDT.
+2026-11-25 13:35:41,037 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 58560.00
+2026-11-25 13:35:41,226 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795624541.0, "order_id": "x-MG43PCSNBBCUT6611c34d053a203f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58560.00000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3584493", "exchange_order_id": "17760716", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 13:35:41,303 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.5952000000000000
+2026-11-25 13:35:41,468 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795624541.0, "order_id": "x-MG43PCSNBBCUT6611c34d053a203f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.5952000000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17760716", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 13:35:41,469 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611c34d053a203f9 completely filled.
+2026-11-25 13:35:42,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #06
+2026-11-25 13:35:42,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58706.639575
+2026-11-25 13:35:42,002 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #6 sell placed
+2026-11-25 13:35:42,270 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611c6af9db3303f9 for 0.00042000 BTC-USDT at 58706.63000000.
+2026-11-25 13:35:42,419 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795624542.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58706.63000000", "order_id": "x-MG43PCSNSBCUT6611c6af9db3303f9", "creation_timestamp": 1795624542.0, "exchange_order_id": "17764424", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:03:48,053 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611c6af9db3303f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58706.63000000 USDT.
+2026-11-25 14:03:48,053 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 58706.63
+2026-11-25 14:03:48,236 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795626228.0, "order_id": "x-MG43PCSNSBCUT6611c6af9db3303f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "58706.63000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3586148", "exchange_order_id": "17764424", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:03:48,276 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.6567846000000000
+2026-11-25 14:03:48,276 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #6 completed
+2026-11-25 14:03:48,453 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795626228.0, "order_id": "x-MG43PCSNSBCUT6611c6af9db3303f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.6567846000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17764424", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:03:48,453 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611c6af9db3303f9 completely filled.
+2026-11-25 14:03:49,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #07
+2026-11-25 14:03:49,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #7 buy placed
+2026-11-25 14:03:49,297 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611ccf876e2603f9 for 0.00042000 BTC-USDT at 58735.18000000.
+2026-11-25 14:03:49,446 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795626229.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58735.18000000", "order_id": "x-MG43PCSNBBCUT6611ccf876e2603f9", "creation_timestamp": 1795626229.0, "exchange_order_id": "17771299", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:23:48,250 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611ccf876e2603f9 amounting to 0.00042000/0.00042000 BTC has been filled at 58735.18000000 USDT.
+2026-11-25 14:23:48,251 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 58735.18
+2026-11-25 14:23:48,384 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627428.0, "order_id": "x-MG43PCSNBBCUT6611ccf876e2603f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "58735.18000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3587717", "exchange_order_id": "17771299", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:23:48,445 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.6687756000000000
+2026-11-25 14:23:48,585 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627428.0, "order_id": "x-MG43PCSNBBCUT6611ccf876e2603f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.6687756000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17771299", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:23:48,585 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611ccf876e2603f9 completely filled.
+2026-11-25 14:23:49,043 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #07
+2026-11-25 14:23:49,043 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 58882.258227
+2026-11-25 14:23:49,043 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #7 sell placed
+2026-11-25 14:23:49,312 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611d170e9e1903f9 for 0.00042000 BTC-USDT at 58882.25000000.
+2026-11-25 14:23:49,452 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627429.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "58882.25000000", "order_id": "x-MG43PCSNSBCUT6611d170e9e1903f9", "creation_timestamp": 1795627429.0, "exchange_order_id": "17776716", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:23:49,455 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611d170e9e1903f9 amounting to 0.00042000/0.00042000 BTC has been filled at 59050.74000000 USDT.
+2026-11-25 14:23:49,455 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 59050.74
+2026-11-25 14:23:49,753 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627429.0, "order_id": "x-MG43PCSNSBCUT6611d170e9e1903f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "59050.74000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3587797", "exchange_order_id": "17776716", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:23:49,830 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.8013108000000000
+2026-11-25 14:23:49,831 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #7 completed
+2026-11-25 14:23:49,970 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627429.0, "order_id": "x-MG43PCSNSBCUT6611d170e9e1903f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.8013108000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17776716", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:23:49,970 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611d170e9e1903f9 completely filled.
+2026-11-25 14:23:50,116 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #08
+2026-11-25 14:23:50,116 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #8 buy placed
+2026-11-25 14:23:50,387 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611d171efcdf03f9 for 0.00042000 BTC-USDT at 59148.42000000.
+2026-11-25 14:23:50,546 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627430.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "59148.42000000", "order_id": "x-MG43PCSNBBCUT6611d171efcdf03f9", "creation_timestamp": 1795627430.0, "exchange_order_id": "17776800", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:23:51,254 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611d171efcdf03f9 amounting to 0.00042000/0.00042000 BTC has been filled at 59148.42000000 USDT.
+2026-11-25 14:23:51,254 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 59148.42
+2026-11-25 14:23:51,433 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627431.0, "order_id": "x-MG43PCSNBBCUT6611d171efcdf03f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "59148.42000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3587801", "exchange_order_id": "17776800", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:23:51,629 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.8423364000000000
+2026-11-25 14:23:51,764 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627431.0, "order_id": "x-MG43PCSNBBCUT6611d171efcdf03f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.8423364000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17776800", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:23:51,764 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611d171efcdf03f9 completely filled.
+2026-11-25 14:23:52,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #08
+2026-11-25 14:23:52,002 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 59296.532982
+2026-11-25 14:23:52,002 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #8 sell placed
+2026-11-25 14:23:52,279 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611d173bc34103f9 for 0.00042000 BTC-USDT at 59296.53000000.
+2026-11-25 14:23:52,423 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627432.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "59296.53000000", "order_id": "x-MG43PCSNSBCUT6611d173bc34103f9", "creation_timestamp": 1795627432.0, "exchange_order_id": "17776824", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:31:23,177 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611d173bc34103f9 amounting to 0.00042000/0.00042000 BTC has been filled at 59296.53000000 USDT.
+2026-11-25 14:31:23,178 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 59296.53
+2026-11-25 14:31:23,516 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627883.0, "order_id": "x-MG43PCSNSBCUT6611d173bc34103f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "59296.53000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3588409", "exchange_order_id": "17776824", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:31:23,593 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.9045426000000000
+2026-11-25 14:31:23,593 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #8 completed
+2026-11-25 14:31:23,884 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627883.0, "order_id": "x-MG43PCSNSBCUT6611d173bc34103f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.9045426000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17776824", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:31:23,885 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611d173bc34103f9 completely filled.
+2026-11-25 14:31:24,000 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #09
+2026-11-25 14:31:24,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #9 buy placed
+2026-11-25 14:31:24,271 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611d322cb6b403f9 for 0.00042000 BTC-USDT at 59302.00000000.
+2026-11-25 14:31:24,586 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795627884.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "59302.00000000", "order_id": "x-MG43PCSNBBCUT6611d322cb6b403f9", "creation_timestamp": 1795627884.0, "exchange_order_id": "17778857", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:35:15,758 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611d322cb6b403f9 amounting to 0.00042000/0.00042000 BTC has been filled at 59302.00000000 USDT.
+2026-11-25 14:35:15,758 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 59302.00
+2026-11-25 14:35:16,156 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795628115.0, "order_id": "x-MG43PCSNBBCUT6611d322cb6b403f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "59302.00000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3588627", "exchange_order_id": "17778857", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:35:16,225 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.9068400000000000
+2026-11-25 14:35:16,592 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795628115.0, "order_id": "x-MG43PCSNBBCUT6611d322cb6b403f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.9068400000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17778857", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:35:16,592 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611d322cb6b403f9 completely filled.
+2026-11-25 14:35:16,659 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #09
+2026-11-25 14:35:16,660 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 59450.497547
+2026-11-25 14:35:16,660 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #9 sell placed
+2026-11-25 14:35:16,939 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT6611d400ad28103f9 for 0.00042000 BTC-USDT at 59450.49000000.
+2026-11-25 14:35:17,260 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795628116.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "59450.49000000", "order_id": "x-MG43PCSNSBCUT6611d400ad28103f9", "creation_timestamp": 1795628116.0, "exchange_order_id": "17779724", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 14:35:25,036 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6611d400ad28103f9 amounting to 0.00042000/0.00042000 BTC has been filled at 59450.49000000 USDT.
+2026-11-25 14:35:25,036 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 59450.49
+2026-11-25 14:35:25,382 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795628125.0, "order_id": "x-MG43PCSNSBCUT6611d400ad28103f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "59450.49000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3588663", "exchange_order_id": "17779724", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 14:35:25,459 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 24.9692058000000000
+2026-11-25 14:35:25,459 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #9 completed
+2026-11-25 14:35:25,791 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795628125.0, "order_id": "x-MG43PCSNSBCUT6611d400ad28103f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.9692058000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17779724", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 14:35:25,791 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6611d400ad28103f9 completely filled.
+2026-11-25 14:35:26,000 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #10
+2026-11-25 14:35:26,001 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #10 buy placed
+2026-11-25 14:35:26,272 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6611d4099575f03f9 for 0.00042000 BTC-USDT at 59458.40000000.
+2026-11-25 14:35:26,585 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795628126.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "59458.40000000", "order_id": "x-MG43PCSNBBCUT6611d4099575f03f9", "creation_timestamp": 1795628126.0, "exchange_order_id": "17779835", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 17:24:52,301 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 17:25:44,253 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:25:10,301 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 19:25:49,886 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:29:40,301 - 126383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 19:29:40,306 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-25 19:29:56,301 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 19:30:35,899 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:30:42,545 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 19:34:56,428 - 126383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 19:35:02,302 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 19:35:13,300 - 126383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 19:35:13,307 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-25 19:36:04,301 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - ERROR - Unexpected error while listening to user stream. Retrying after 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/user_stream_tracker_data_source.py", line 45, in listen_for_user_stream
+    self._ws_assistant = await self._connected_websocket_assistant()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_user_stream_data_source.py", line 39, in _connected_websocket_assistant
+    await ws.connect(ws_url=url, ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://ws-api.testnet.binance.vision/ws-api/v3
+2026-11-25 19:36:07,536 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:36:15,369 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 19:41:46,300 - 126383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 19:41:46,306 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-25 19:42:13,301 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 19:42:49,278 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 19:42:57,199 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:52:23,301 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 19:52:29,897 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:57:16,333 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 19:57:17,335 - 126383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 19:57:20,311 - 126383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 19:57:20,315 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-25 19:57:29,170 - 126383 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-25 19:58:22,499 - 126383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 21:01:38,603 - 126383 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6611d4099575f03f9 amounting to 0.00042000/0.00042000 BTC has been filled at 59458.40000000 USDT.
+2026-11-25 21:01:38,603 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00042000 BTC-USDT at 59458.40
+2026-11-25 21:01:38,763 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795651298.0, "order_id": "x-MG43PCSNBBCUT6611d4099575f03f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "59458.40000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3606254", "exchange_order_id": "17779835", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 21:01:38,841 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00042000 quote 24.9725280000000000
+2026-11-25 21:01:38,996 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795651298.0, "order_id": "x-MG43PCSNBBCUT6611d4099575f03f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "24.9725280000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17779835", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 21:01:38,997 - 126383 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6611d4099575f03f9 completely filled.
+2026-11-25 21:01:39,068 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #10
+2026-11-25 21:01:39,069 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 59607.289174
+2026-11-25 21:01:39,069 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #10 sell placed
+2026-11-25 21:01:39,383 - 126383 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT66122a5d24e0b03f9 for 0.00042000 BTC-USDT at 59607.28000000.
+2026-11-25 21:01:39,530 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795651299.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00042000", "price": "59607.28000000", "order_id": "x-MG43PCSNSBCUT66122a5d24e0b03f9", "creation_timestamp": 1795651299.0, "exchange_order_id": "17867186", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 21:01:39,531 - 126383 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT66122a5d24e0b03f9 amounting to 0.00042000/0.00042000 BTC has been filled at 60444.93000000 USDT.
+2026-11-25 21:01:39,531 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00042000 BTC-USDT at 60444.93
+2026-11-25 21:01:39,689 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795651299.0, "order_id": "x-MG43PCSNSBCUT66122a5d24e0b03f9", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "60444.93000000", "amount": "0.00042000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3606345", "exchange_order_id": "17867186", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-25 21:01:39,767 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00042000 quote 25.3868706000000000
+2026-11-25 21:01:39,767 - 126383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #10 completed
+2026-11-25 21:01:39,915 - 126383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795651299.0, "order_id": "x-MG43PCSNSBCUT66122a5d24e0b03f9", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00042000", "quote_asset_amount": "25.3868706000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17867186", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-25 21:01:39,915 - 126383 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT66122a5d24e0b03f9 completely filled.
+2026-11-25 21:01:40,027 - 126383 - hummingbot.client.hummingbot_application - INFO - stop command initiated.
+2026-11-25 21:01:40,027 - 126383 - hummingbot.core.trading_core - INFO - Strategy stopped successfully
+2026-11-25 21:01:40,029 - 126383 - hummingbot.core.trading_core - INFO - Clock stopped successfully
+2026-11-26 01:42:11,219 - 126383 - hummingbot.client.hummingbot_application - ERROR - MQTT is already stopped!

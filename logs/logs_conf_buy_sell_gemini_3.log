@@ -1,0 +1,11 @@
+2026-11-27 02:25:28,509 - 260936 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT6613964985c7d1c34 amounting to 0.00040000/0.00040000 BTC has been filled at 61781.55000000 USDT.
+2026-11-27 02:25:28,527 - 260936 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00040000 BTC-USDT at 61781.55
+2026-11-27 02:25:28,676 - 260936 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795757128.0, "order_id": "x-MG43PCSNSBCUT6613964985c7d1c34", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "61781.55000000", "amount": "0.00040000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3673776", "exchange_order_id": "18205448", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-27 02:25:28,754 - 260936 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00040000 quote 24.7126200000000000
+2026-11-27 02:25:28,754 - 260936 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #10 completed
+2026-11-27 02:25:28,937 - 260936 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795757128.0, "order_id": "x-MG43PCSNSBCUT6613964985c7d1c34", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00040000", "quote_asset_amount": "24.7126200000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "18205448", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-27 02:25:28,937 - 260936 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT6613964985c7d1c34 completely filled.
+2026-11-27 02:25:29,015 - 260936 - hummingbot.client.hummingbot_application - INFO - stop command initiated.
+2026-11-27 02:25:29,015 - 260936 - hummingbot.core.trading_core - INFO - Strategy stopped successfully
+2026-11-27 02:25:29,016 - 260936 - hummingbot.core.trading_core - INFO - Clock stopped successfully
+2026-11-27 06:36:26,330 - 260936 - hummingbot.client.hummingbot_application - ERROR - MQTT is already stopped!

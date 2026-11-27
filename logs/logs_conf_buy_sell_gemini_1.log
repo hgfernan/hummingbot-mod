@@ -1,0 +1,891 @@
+2026-11-24 14:44:15,021 - 32531 - hummingbot.core.trading_core - INFO - Markets recorder initialized with database: conf_buy_sell_gemini_1
+2026-11-24 14:44:15,092 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Started
+2026-11-24 14:44:15,092 - 32531 - hummingbot.core.trading_core - INFO - Creating the clock with tick size: 1.0
+2026-11-24 14:44:15,092 - 32531 - hummingbot.core.trading_core - INFO - Clock started successfully
+2026-11-24 14:44:15,095 - 32531 - hummingbot.core.trading_core - INFO - 'buy_sell_gemini' strategy execution started.
+2026-11-24 14:44:15,096 - 32531 - hummingbot.core.trading_core - INFO - Strategy buy_sell_gemini started successfully
+2026-11-24 14:44:15,881 - 32531 - hummingbot.connector.exchange.binance.binance_exchange.BinanceExchange - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-24 14:44:16,000 - 32531 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-24 14:44:16,882 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - INFO - Subscribed to public order book and trade channels...
+2026-11-24 14:44:17,000 - 32531 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-24 14:44:17,052 - 32531 - hummingbot.core.data_type.order_book_tracker - INFO - Initialized order book for BTC-USDT. 1/1 completed.
+2026-11-24 14:44:17,099 - 32531 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-24 14:44:18,001 - 32531 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-24 14:44:18,098 - 32531 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-24 14:44:20,000 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #01
+2026-11-24 14:44:20,013 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 buy placed
+2026-11-24 14:44:20,287 - 32531 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT6610942962c720721 for 0.00041000 BTC-USDT at 60075.40000000.
+2026-11-24 14:44:20,429 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795542260.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00041000", "price": "60075.40000000", "order_id": "x-MG43PCSNBBCUT6610942962c720721", "creation_timestamp": 1795542260.0, "exchange_order_id": "17453801", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-24 14:44:32,524 - 32531 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT6610942962c720721 amounting to 0.00041000/0.00041000 BTC has been filled at 60075.40000000 USDT.
+2026-11-24 14:44:32,525 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00041000 BTC-USDT at 60075.40
+2026-11-24 14:44:32,669 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795542272.0, "order_id": "x-MG43PCSNBBCUT6610942962c720721", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "60075.40000000", "amount": "0.00041000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3518660", "exchange_order_id": "17453801", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-24 14:44:32,719 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00041000 quote 24.6309140000000000
+2026-11-24 14:44:32,878 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795542272.0, "order_id": "x-MG43PCSNBBCUT6610942962c720721", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00041000", "quote_asset_amount": "24.6309140000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17453801", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-24 14:44:32,879 - 32531 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT6610942962c720721 completely filled.
+2026-11-24 14:44:33,096 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #01
+2026-11-24 14:44:33,097 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 60225.834145
+2026-11-24 14:44:33,097 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 sell placed
+2026-11-24 14:44:33,364 - 32531 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT66109435dfe760721 for 0.00041000 BTC-USDT at 60225.83000000.
+2026-11-24 14:44:33,590 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795542273.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00041000", "price": "60225.83000000", "order_id": "x-MG43PCSNSBCUT66109435dfe760721", "creation_timestamp": 1795542273.0, "exchange_order_id": "17453857", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-24 15:01:51,488 - 32531 - hummingbot.connector.client_order_tracker - INFO - The SELL order x-MG43PCSNSBCUT66109435dfe760721 amounting to 0.00041000/0.00041000 BTC has been filled at 60225.83000000 USDT.
+2026-11-24 15:01:51,489 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.00041000 BTC-USDT at 60225.83
+2026-11-24 15:01:51,643 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795543311.0, "order_id": "x-MG43PCSNSBCUT66109435dfe760721", "trading_pair": "BTC-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "60225.83000000", "amount": "0.00041000", "trade_fee": {"percent": "0", "percent_token": "USDT", "flat_fees": [{"token": "USDT", "amount": "0E-8"}]}, "exchange_trade_id": "3519469", "exchange_order_id": "17453857", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-24 15:01:51,715 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT BTC-USDT: base 0.00041000 quote 24.6925903000000000
+2026-11-24 15:01:51,715 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #1 completed
+2026-11-24 15:01:51,842 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795543311.0, "order_id": "x-MG43PCSNSBCUT66109435dfe760721", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00041000", "quote_asset_amount": "24.6925903000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17453857", "event_name": "SellOrderCompletedEvent", "event_source": "binance"}
+2026-11-24 15:01:51,842 - 32531 - hummingbot.connector.client_order_tracker - INFO - SELL order x-MG43PCSNSBCUT66109435dfe760721 completely filled.
+2026-11-24 15:01:52,000 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #02
+2026-11-24 15:01:52,001 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #2 buy placed
+2026-11-24 15:01:52,272 - 32531 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT66109814a68970721 for 0.00041000 BTC-USDT at 60230.03000000.
+2026-11-24 15:01:52,443 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795543312.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00041000", "price": "60230.03000000", "order_id": "x-MG43PCSNBBCUT66109814a68970721", "creation_timestamp": 1795543312.0, "exchange_order_id": "17457705", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-24 15:02:07,722 - 32531 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT66109814a68970721 amounting to 0.00041000/0.00041000 BTC has been filled at 60230.03000000 USDT.
+2026-11-24 15:02:07,722 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00041000 BTC-USDT at 60230.03
+2026-11-24 15:02:07,861 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795543327.0, "order_id": "x-MG43PCSNBBCUT66109814a68970721", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "60230.03000000", "amount": "0.00041000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3519492", "exchange_order_id": "17457705", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-24 15:02:07,940 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00041000 quote 24.6943123000000000
+2026-11-24 15:02:08,095 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795543327.0, "order_id": "x-MG43PCSNBBCUT66109814a68970721", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00041000", "quote_asset_amount": "24.6943123000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "17457705", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-24 15:02:08,095 - 32531 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT66109814a68970721 completely filled.
+2026-11-24 15:02:08,155 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #02
+2026-11-24 15:02:08,155 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 60380.851339
+2026-11-24 15:02:08,155 - 32531 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #2 sell placed
+2026-11-24 15:02:08,428 - 32531 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT661098240e7f90721 for 0.00041000 BTC-USDT at 60380.85000000.
+2026-11-24 15:02:08,579 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795543328.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00041000", "price": "60380.85000000", "order_id": "x-MG43PCSNSBCUT661098240e7f90721", "creation_timestamp": 1795543328.0, "exchange_order_id": "17457789", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-25 00:59:57,301 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - WARNING - The websocket connection was closed (WS error: No PONG received after 15.0 seconds)
+2026-11-25 01:00:59,301 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:02:02,301 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:03:05,301 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:04:08,301 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:04:24,301 - 32531 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 01:04:28,577 - 32531 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-25 01:05:11,301 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:05:30,686 - 32531 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 01:06:14,312 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:07:03,302 - 32531 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://api.gateio.ws/api/v4/spot/tickers
+2026-11-25 01:07:17,302 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error occurred when listening to order book streams. Retrying in 5 seconds...
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohappyeyeballs/impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/timeouts.py", line 117, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/data_type/order_book_tracker_data_source.py", line 79, in listen_for_subscriptions
+    ws: WSAssistant = await self._connected_websocket_assistant()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 111, in _connected_websocket_assistant
+    await ws.connect(ws_url=CONSTANTS.WSS_URL,
+                     ping_timeout=CONSTANTS.WS_HEARTBEAT_TIME_INTERVAL)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/ws_assistant.py", line 45, in connect
+    await self._connection.connect(
+    ...<4 lines>...
+        max_msg_size=max_msg_size)
+  File "/home/hilton/git_release/hummingbot-mod/hummingbot/core/web_assistant/connections/ws_connection.py", line 39, in connect
+    self._connection = await self._client_session.ws_connect(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host wss://stream.testnet.binance.vision/ws
+2026-11-25 01:07:30,688 - 32531 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-25 01:07:31,080 - 32531 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - INFO - Subscribed to public order book and trade channels...
+2026-11-25 01:08:32,701 - 32531 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-25 11:23:08,371 - 32531 - hummingbot.core.trading_core - INFO - Strategy stopped successfully
+2026-11-25 11:23:08,794 - 32531 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795616588.0, "order_id": "x-MG43PCSNSBCUT661098240e7f90721", "exchange_order_id": "17457789", "event_name": "OrderCancelledEvent", "event_source": "binance"}
+2026-11-25 11:23:08,794 - 32531 - hummingbot.connector.client_order_tracker - INFO - Successfully canceled order x-MG43PCSNSBCUT661098240e7f90721.
+2026-11-25 11:23:09,796 - 32531 - hummingbot.core.trading_core - INFO - Clock stopped successfully
+2026-11-25 11:23:09,852 - 32531 - hummingbot.client.hummingbot_application - ERROR - MQTT is already stopped!
