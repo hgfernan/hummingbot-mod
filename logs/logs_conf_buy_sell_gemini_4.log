@@ -1,0 +1,35 @@
+2026-11-27 10:05:23,375 - 373176 - hummingbot.core.trading_core - INFO - Markets recorder initialized with database: conf_buy_sell_gemini_4
+2026-11-27 10:05:23,398 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - Started
+2026-11-27 10:05:23,398 - 373176 - hummingbot.core.trading_core - INFO - Creating the clock with tick size: 1.0
+2026-11-27 10:05:23,398 - 373176 - hummingbot.core.trading_core - INFO - Clock started successfully
+2026-11-27 10:05:23,401 - 373176 - hummingbot.core.trading_core - INFO - 'buy_sell_gemini' strategy execution started.
+2026-11-27 10:05:23,401 - 373176 - hummingbot.core.trading_core - INFO - Strategy buy_sell_gemini started successfully
+2026-11-27 10:05:24,000 - 373176 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-27 10:05:24,440 - 373176 - hummingbot.connector.exchange.binance.binance_exchange.BinanceExchange - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-27 10:05:25,063 - 373176 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-27 10:05:25,314 - 373176 - hummingbot.core.data_type.order_book_tracker - INFO - Initialized order book for BTC-USDT. 1/1 completed.
+2026-11-27 10:05:25,409 - 373176 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - INFO - Subscribed to public order book and trade channels...
+2026-11-27 10:05:25,752 - 373176 - hummingbot.connector.exchange.binance.binance_api_user_stream_data_source.BinanceAPIUserStreamDataSource - INFO - Successfully subscribed to user data stream via WebSocket API
+2026-11-27 10:05:26,001 - 373176 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-27 10:05:26,496 - 373176 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-27 10:05:28,001 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #01
+2026-11-27 10:05:28,002 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 buy placed
+2026-11-27 10:05:28,277 - 373176 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT BUY order x-MG43PCSNBBCUT66141b6ce3e883eab for 0.00040000 BTC-USDT at 61584.00000000.
+2026-11-27 10:05:28,420 - 373176 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795784728.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00040000", "price": "61584.00000000", "order_id": "x-MG43PCSNBBCUT66141b6ce3e883eab", "creation_timestamp": 1795784728.0, "exchange_order_id": "18341107", "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "binance"}
+2026-11-27 10:05:47,441 - 373176 - hummingbot.connector.client_order_tracker - INFO - The BUY order x-MG43PCSNBBCUT66141b6ce3e883eab amounting to 0.00040000/0.00040000 BTC has been filled at 61584.00000000 USDT.
+2026-11-27 10:05:47,442 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.00040000 BTC-USDT at 61584.00
+2026-11-27 10:05:47,581 - 373176 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795784747.0, "order_id": "x-MG43PCSNBBCUT66141b6ce3e883eab", "trading_pair": "BTC-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "61584.00000000", "amount": "0.00040000", "trade_fee": {"percent": "0", "percent_token": "BTC", "flat_fees": [{"token": "BTC", "amount": "0E-8"}]}, "exchange_trade_id": "3696823", "exchange_order_id": "18341107", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "binance"}
+2026-11-27 10:05:47,648 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT BTC-USDT: base 0.00040000 quote 24.6336000000000000
+2026-11-27 10:05:47,790 - 373176 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795784747.0, "order_id": "x-MG43PCSNBBCUT66141b6ce3e883eab", "base_asset": "BTC", "quote_asset": "USDT", "base_asset_amount": "0.00040000", "quote_asset_amount": "24.6336000000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": "18341107", "event_name": "BuyOrderCompletedEvent", "event_source": "binance"}
+2026-11-27 10:05:47,790 - 373176 - hummingbot.connector.client_order_tracker - INFO - BUY order x-MG43PCSNBBCUT66141b6ce3e883eab completely filled.
+2026-11-27 10:05:48,001 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #01
+2026-11-27 10:05:48,001 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 61738.211688
+2026-11-27 10:05:48,002 - 373176 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 sell placed
+2026-11-27 10:05:48,276 - 373176 - hummingbot.connector.client_order_tracker - INFO - Created LIMIT SELL order x-MG43PCSNSBCUT66141b7ff6b0a3eab for 0.00040000 BTC-USDT at 61738.21000000.
+2026-11-27 10:05:48,426 - 373176 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795784748.0, "type": "OrderType.LIMIT", "trading_pair": "BTC-USDT", "amount": "0.00040000", "price": "61738.21000000", "order_id": "x-MG43PCSNSBCUT66141b7ff6b0a3eab", "creation_timestamp": 1795784748.0, "exchange_order_id": "18341185", "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "binance"}
+2026-11-28 06:07:03,861 - 373176 - hummingbot.client.hummingbot_application - INFO - stop command initiated.
+2026-11-28 06:07:03,861 - 373176 - hummingbot.core.trading_core - INFO - Strategy stopped successfully
+2026-11-28 06:07:04,310 - 373176 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1795856824.0, "order_id": "x-MG43PCSNSBCUT66141b7ff6b0a3eab", "exchange_order_id": "18341185", "event_name": "OrderCancelledEvent", "event_source": "binance"}
+2026-11-28 06:07:04,310 - 373176 - hummingbot.connector.client_order_tracker - INFO - Successfully canceled order x-MG43PCSNSBCUT66141b7ff6b0a3eab.
+2026-11-28 06:07:04,312 - 373176 - hummingbot.core.trading_core - INFO - Clock stopped successfully
+2026-11-28 06:07:20,496 - 373176 - hummingbot.client.hummingbot_application - ERROR - MQTT is already stopped!
